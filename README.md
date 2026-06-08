@@ -1,6 +1,6 @@
 # Smart Meal Distribution System - Mock API
 
-API ini adalah implementasi mock backend untuk LKS SMK Jabar 2026. Aplikasi menggunakan FastAPI untuk menyediakan endpoint dummy dengan autentikasi Bearer Token, daftar pesanan, detail pesanan, dan update status pesanan.
+API ini adalah implementasi mock backend untuk LKS ITSSFB SMK Jabar 2026. Aplikasi menggunakan FastAPI untuk menyediakan endpoint dummy dengan autentikasi Bearer Token, daftar pesanan, detail pesanan, dan update status pesanan.
 
 ## Fitur
 
